@@ -1,0 +1,8 @@
+{
+  "name": "News-to-Interactive AI Explorer",
+  "description": "An AI-powered system that transforms static news articles into immersive, interactive web experiences. It analyzes content, plans UX, and generates ready-to-use HTML/JS interactions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
